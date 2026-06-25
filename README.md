@@ -34,13 +34,13 @@ A responsive password generator built with React and Tailwind CSS. Users can gen
 1. Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone <https://github.com/ShauryGupta07/password-generator.git>
 ```
 
 2. Navigate to the project folder
 
 ```bash
-cd <repository-name>
+cd <password-generator>
 ```
 
 3. Install dependencies
